@@ -9,3 +9,7 @@ The difference with other guides, is that this guide does not give you the answe
 The page structure is set up in a way that when reading the titles of pages and headings, you will not immediately be spoiled too much.
 
 That said, it is still recommended to first finish the whole game for the first time before reading this guide.
+
+## Want to help?
+
+Help is very welcome! Anyone can make changes to the wiki, so please help out if you have the time!
