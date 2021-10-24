@@ -25,3 +25,11 @@ If the Caged Wolf is played in a game, and it loses all of its health, the card 
 
 # Card-related secrets
 
+## Why are the talking cards slowly changing appearance?
+
+<details>
+<summary>
+Answer
+</summary>
+This will be revealed in due time during the later sections of the game.
+</details>
