@@ -36,3 +36,151 @@ The second-to-last ERROR video contains the following post-it note:
 It reads: `MYCOLOG1ST12|P3RH4PS??|BL00D$L3TT3R80X`
 
 </details>
+
+## Where do I even get started with this first clue?
+
+<details>
+<summary>
+Answer
+</summary>
+This format of cypher is known from previous games that Daniel Mullins made (specifically 'The Hex').
+It means that the parts split by `|`-s are separate clues which would lead to three separate answers (which, when combined, would result in the full answer cypher).
+
+So there are three 'subclues':
+
+- MYCOLOG1ST12
+- P3RH4PS??
+- BL00D$L3TT3R80X
+</details>
+
+## I have the first clue, but where is the 'lock'?
+
+<details>
+<summary>
+Hint 1
+</summary>
+The clue is a cypher, so we need to find some place where cyphers can be entered. So 'decrypting a file' rather than 'putting a lock in a key'.
+</details>
+
+
+<details>
+<summary>
+Hint 2
+</summary>
+You need to somehow break out of 'Inscryption the game' into the rest of the floppy drive.
+</details>
+
+
+<details>
+<summary>
+Hint 3
+</summary>
+The place to do this, is just after starting a 'new game' (but before it shows graphics).
+</details>
+
+<details>
+<summary>
+Answer
+</summary>
+This is tricky to figure out if you do not have a background in programming.
+
+Press `Ctrl + C` while the white "Loading ... " lines of text are shown.
+This will 'interrupt' the game program, instead opening up a command-line interface.
+Here you have a couple of commands to look around and interact with the folders and files stored on the floppy drive.
+
+</details>
+
+## How to interact with the CLI?
+
+<details>
+<summary>
+Hint 1
+</summary>
+Type `help` for help.
+</details>
+
+<details>
+<summary>
+Hint 2
+</summary>
+Note that all commands are case-sensitive.
+</details>
+
+<details>
+<summary>
+Hint 3
+</summary>
+Look at the current files using `ls`.
+
+Change directories using `cd NameOfDirectory`.
+
+Check particular files using `open NameOfFile` (note that this only works on text files).
+</details>
+
+<details>
+<summary>
+Answer
+</summary>
+The encrypted cyphertext is the `OLD_DATA/log.txt`.
+
+You can attempt decryption by typing `decode log.txt` followed by your current guess as to what the decryption key should be.
+After this, type `save log.txt` to 'save' the decoded text to the file again.
+</details>
+
+## Clue 1.1
+
+<details>
+<summary>
+The Clue
+</summary>
+MYCOLOG1ST12
+</details>
+
+<details>
+<summary>
+Hint 1
+</summary>
+Be sure to interact with the Mycologists a whole lot during Act 2 of the game.
+</details>
+
+<details>
+<summary>
+Hint 2
+</summary>
+After interacting enough, they will give you a 3D key to use in Act 3.
+</details>
+
+<details>
+<summary>
+Hint 3
+</summary>
+The location to use their key in Act 3 is in the 'bottom right' (the only diagonal movement in Botopia) of the corresponding location on the world map of their hut in Act 2.
+</details>
+
+<details>
+<summary>
+Hint 4
+</summary>
+During their boss battle in Act 3, they will spawn a monster whose name is very odd.
+</details>
+
+<details>
+<summary>
+Hint 5
+</summary>
+![](https://lh3.googleusercontent.com/QGgqyd5AmRQsqXB7McYPBNqaHqdTPrw1wkWiNH0wB3s8JbGrGrlTevF0mhZwhgvPQLzHAp9PsQMQ5o9UmlGPRf437o5IlmXu11t6gWJ35L_3Rb7ACBnqsEp4FyRwR8wTkte1YcRF=s1600)
+
+</details>
+
+
+
+<details>
+<summary>
+Answer
+</summary>
+The rest of the clue states that we need the 'first 12' characters from the creature name. So:
+`918234489010`.
+
+This is the first part of Clue 1.
+
+</details>
