@@ -184,3 +184,49 @@ The rest of the clue states that we need the 'first 12' characters from the crea
 This is the first part of Clue 1.
 
 </details>
+
+
+## Clue 1.2
+
+<details>
+<summary>
+The Clue
+</summary>
+P3RHAPS??
+</details>
+
+<details>
+<summary>
+Hint 1
+</summary>
+Look closely at the credits of the game.
+</details>
+
+<details>
+<summary>
+Hint 2
+</summary>
+What does 'Natas' spell backwards?
+</details>
+
+<details>
+<summary>
+Hint 3
+</summary>
+In Daniel Mullins' previous game 'The Hex', there was an easter egg known as "A Beeper, Perhaps??".
+</details>
+
+
+<details>
+<summary>
+Hint 3
+</summary>
+Closely investigate the asset links in the credits
+</details>
+
+<details>
+<summary>
+Answer
+</summary>
+The provided link for the Beeper model does not, in fact, exist. The two question marks in the link indicates that we need to replace `P3RHAPS??` with the equivalent characters from the URL. So the second part of the cipher is `8339344??`. 
+</details>
