@@ -233,3 +233,53 @@ Answer
 
 The provided link for the Beeper model does not, in fact, exist. The two question marks in the link indicates that we need to replace `P3RHAPS??` with the equivalent characters from the URL. So the second part of the cipher is `8339344??`. 
 </details>
+
+
+
+## Clue 1.3
+
+<details>
+<summary>
+The Clue
+</summary>
+BL00D$L3TT3R80X
+</details>
+
+<details>
+<summary>
+Hint 1
+</summary>
+What might 'Letterbox' mean?
+</details>
+
+<details>
+<summary>
+Hint 2
+</summary>
+'BL00D$' might be read as 'bloods' but what is it referring to?
+</details>
+
+<details>
+<summary>
+Hint 3
+</summary>
+Try visiting the bone lord in Act 2.
+</details>
+
+
+<details>
+<summary>
+Hint 4
+</summary>
+Visiting the Bone Lord in Act 2 requires an 'obol'. This can be obtained by playing two 'broken obol' cards during a game.
+</details>
+
+<details>
+<summary>
+Answer
+</summary>
+
+Besides his normal secrets (giving you a special card and a key for Act 3), a special message will be shown if you have your screen in letterbox (4:3) format: `8043!$702D!!$666`
+
+(or: “Bone !$ Lord!!$ 666” in l33t)
+</details>
