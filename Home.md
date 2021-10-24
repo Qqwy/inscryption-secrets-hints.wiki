@@ -1,6 +1,6 @@
 Welcome to the Inscryption Secrets Hints wiki!
 
-![](dancing_wizard_flat.svg)
+![](https://github.com/Qqwy/inscryption-secrets-hints/blob/main/dancing_wizard_flat.svg)
 
 The goal of these pages is to give you hints for all the secrets which have been discovered by the Inscryption community so far.
 
