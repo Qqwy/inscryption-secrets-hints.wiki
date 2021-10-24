@@ -228,5 +228,8 @@ Closely investigate the asset links in the credits
 <summary>
 Answer
 </summary>
+
+![](https://lh3.googleusercontent.com/ElNzIA1TCXnu-ZUM8uth3FFwVz7FIzi0VfaU_UvpKvhgS3YbL4TlmRB6ojM1cmvSBeCPV5aCpdltKMYLlAg2R3pxE-McevDJaxOI6ialqHrzumU5U8JK-WCRjY7YOSGaaDw3eC-2=s1600)
+
 The provided link for the Beeper model does not, in fact, exist. The two question marks in the link indicates that we need to replace `P3RHAPS??` with the equivalent characters from the URL. So the second part of the cipher is `8339344??`. 
 </details>
