@@ -3,7 +3,7 @@
 ### ARG/General secrets
 
 <details>
-There might be some holes in the walls
+There might be some holes in the trees
 <summary>
 Hint 1
 </summary>
