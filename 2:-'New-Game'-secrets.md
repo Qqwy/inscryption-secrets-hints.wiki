@@ -58,3 +58,31 @@ Answer
 
 ### The sacrifice?
 I wonder what the bone lord could possibly want...
+
+<details>
+I wonder if he wants something from the undead pack...
+<summary>
+Hint 1
+</summary>
+</details>
+
+<details>
+Those two (forgot name) halves seem unique
+<summary>
+Hint 2
+</summary>
+</details>
+
+<details>
+Maybe try combining the (forgot names)
+<summary>
+Hint 3
+</summary>
+</details>
+
+<details>
+If you don't have the two (forgot name) halves, buy them from the shop in grimora's crypt then put them side by side in a battle. Then talk to the bonelord and go down the staircase
+<summary>
+Answer
+</summary>
+</details>
