@@ -35,7 +35,7 @@ Answer 2
 
 (In progress)
 
-# Bone lord (ARG)
+# Bone lord (ARG / some useful stuff (and selling your soul!))
 
 ### Where to find him in act 2
 
