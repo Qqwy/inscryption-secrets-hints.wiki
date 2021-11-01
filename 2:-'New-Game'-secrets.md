@@ -1,42 +1,31 @@
-# Spawning in!
+# Leshy's cabins secrets (ACT 2)
 
-### What deck to choose...
-
-What deck you choose does not matter but the mage deck is considered hard, the tech deck is complex with its mechanics, the beat deck is quite familiar but getting synergies take a while, and the undead deck is quite powerful if you have the correct cards
-
-
-
-# Leshy's cabin (ACT 2)
-
-### Where to start:
-
-Leshy's cabin is probably the first place you should go to as the puzzles are easy and so are the fights. It is located in the top right of the map.
-
+### ARG/General secrets
 
 <details>
-To fight leshy you must beat his "affiliates" in a card battle
+There might be some holes in the walls
 <summary>
 Hint 1
 </summary>
 </details>
 
 <details>
-Each of his friends require a picture from a camera before you fight them
+Try looking for some holes in the trees to the left and right areas of leshy's cabin
 <summary>
 Hint 2
 </summary>
 </details>
 
 <details>
-The camera comes from leshy himself when you talk to him in his cabin
+Go to the area where a picture of the bait can be taken and walk up into the opening in the trees.
 <summary>
-Hint 3
+Answer 1
 </summary>
 </details>
 
 <details>
-Walk into the cabin and talk to leshy to get his camera
+Go to the area where you trap the rabbit and go up into a clearing in the trees. The woodcarver is there and she has quite a lot of dialog about `OLD_DATA`
 <summary>
-Answer
+Answer 2
 </summary>
 </details>
