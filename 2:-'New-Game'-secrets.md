@@ -43,8 +43,15 @@ Hint 1
 </details>
 
 <details>
-I wonder what's down that stairwell to the right in grimora's crypt...
+I wonder what's down that stairwell in grimora's crypt...
 <summary>
 Hint 2
+</summary>
+</details>
+
+<details>
+Go to grimora's crypt and walk down the stairwell behind the 2nd ghoul
+<summary>
+Answer
 </summary>
 </details>
