@@ -55,3 +55,6 @@ Go to grimora's crypt and walk down the stairwell behind the 2nd ghoul
 Answer
 </summary>
 </details>
+
+### The sacrifice?
+I wonder what the bone lord could possibly want...
