@@ -30,3 +30,7 @@ OLD_DATA
 Answer 2
 </summary>
 </details>
+
+# Bone lord (ARG)
+
+### Where to find him in act 2
