@@ -34,3 +34,17 @@ Answer 2
 # Bone lord (ARG)
 
 ### Where to find him in act 2
+
+<details>
+Grimora is a scrybe of the dead... I wonder if the bone lord would be in her area?
+<summary>
+Hint 1
+</summary>
+</details>
+
+<details>
+I wonder what's down that stairwell to the right in grimora's crypt...
+<summary>
+Hint 2
+</summary>
+</details>
