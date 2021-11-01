@@ -1,4 +1,4 @@
-#Spawning in!
+# Spawning in!
 
 ### What deck to choose.
 
