@@ -1,4 +1,4 @@
-# Leshy's cabin
+# Leshy's cabin (ACT 2)
 
 ### Where to start:
 
