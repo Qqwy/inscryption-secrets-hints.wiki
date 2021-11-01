@@ -24,7 +24,8 @@ Answer 1
 </details>
 
 <details>
-Go to the area where you trap the rabbit and go up into a clearing in the trees. The woodcarver is there and she has quite a lot of dialog about `OLD_DATA`
+Go to the area where you trap the rabbit and go up into a clearing in the trees. The woodcarver is there and she has quite a lot of dialog about 
+OLD_DATA
 <summary>
 Answer 2
 </summary>
