@@ -31,6 +31,10 @@ Answer 2
 </summary>
 </details>
 
+### Puzzle guide
+
+(In progress)
+
 # Bone lord (ARG)
 
 ### Where to find him in act 2
