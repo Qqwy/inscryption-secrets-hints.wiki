@@ -921,3 +921,5 @@ PSA: The ‘Lucky Carder’ YouTube-channel (this one) is created and maintained
 And the final line, The End, signifies the ARG is now over.
 
 </details>
+
+https://docs.google.com/document/d/1O5R23P03Kn79gBLANXiR97yFaTisA7LwT17SApuKd64/edit
