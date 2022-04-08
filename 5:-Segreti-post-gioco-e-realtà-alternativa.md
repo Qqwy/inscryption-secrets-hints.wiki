@@ -181,9 +181,7 @@ Visitarlo nell'Atto 2 ti darà una chiave per l'Atto 3. Quando vai da lui nell'A
 Risposta
 </summary>
 
-Prima cifra: `918234489010|8339344??|8043!$702D!!$666`
-
-Inserendo `918234489010|8339344??|8043!$702D!!$666` quando si decodifica `log.txt`, il testo cambierà nel seguente:
+La prima cifra è `918234489010|8339344??|8043!$702D!!$666`. Inserendola quando si decodifica `log.txt`, il testo cambierà nel seguente:
 
 ![](https://lh5.googleusercontent.com/QKnz7xBMgggmUcJGJt-S27Is2DhpDwz6wEMn08AnJWBYu_mcckZ_mkT88X_F3WTivFUnN3Web9FPdyh9O10GpNHwQ_3bb31QJYvpBsB298K9y0-mq1CSCxxP9wnHIQ3Gz2Pmj9xh=s1600)
 
