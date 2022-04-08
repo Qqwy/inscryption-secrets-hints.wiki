@@ -194,105 +194,112 @@ Mettendo tutto insieme otteniamo: `SE:167BP:TRU|23K2F!00R|ARCHIV$NEW#GAME?`
 
 <details>
 <summary>
-The Clue
+Punto di partenza
 </summary>
-SE:167BP:TRU
+
+`SE:167BP:TRU`
 </details>
 
 <details>
 <summary>
-Hint 1
+Suggerimento 1
 </summary>
-These letters form a bunch of abbreviations.
+
+Queste lettere in realtà, sono molte abbreviazioni.
 </details>
 
 <details>
 <summary>
-Hint 2
+Suggerimento 2
 </summary>
-'SE' stands for 'Save Editing' and/or 'Story Event'
+
+`SE` sta per "Save Editing" e/o "Story Event".
 </details>
 
 <details>
 <summary>
-Hint 3
+Suggerimento 3
 </summary>
-Something changes in your game if you alter your `SaveFile.gwsave` file (in the Inscryption steam folder)
+
+Qualcosa cambia nel gioco se modifichi il tuo file `SaveFile.gwsave` (nella cartella di installazione).
 </details>
 
 <details>
 <summary>
-Answer
+Risposta
 </summary>
-Open up your `SaveFile.gwsave` and make the following changes.
 
-Type "167" in your completed events object:
+Apri il tuo `SaveFile.gwsave` e apporta le seguenti modifiche:
+
+Scrivi "167" nell'oggetto degli eventi completati:
 ![](https://lh3.googleusercontent.com/g_lEu5w6Ylhx-n6ncFjgjVYm9gpEfosetgkIqXVLh3mIafjVswsYAeSVNNZBZZMp8f9tTO-2Sqnd0HQppZa-2lv1gjv4PrInW7G7BdWwGN5uS-5cxtR94rP2xi91aOWtYzJBQDlK=s1600)
 
-Set "bonelordPuzzleActive" to "true":
+Setta "bonelordPuzzleActive" a "true":
 ![](https://lh6.googleusercontent.com/hmwkWUk27Rcj1-r-fGTXcEoH43uvBTa2KTi9QSK16Ah0bTnyVQODqP6PrXnTMKtgr46VLscT9a7M_HAuuwIyssc9iToneq6yH11-1Y80f9UBSL76KYFueYXLQ4Uu9oHmVZJuEsVR=s1600)
 
-and then go (through e.g. chapter select) to chapter 2 (Leshy's cabin post-tutorial), you can click on the Bone Lord's skull many times.
+e poi vai (attraverso, ad esempio, la selezione del capitolo) al capitolo 2 (la cabina di Leshy dopo il tutorial), puoi fare clic sul teschio del Signore delle Ossa molte volte.
 
-When his eyes glow red, he will show the following message: `IAMLRNED2MCH`.
-(Note that it is normal that the game will crash after this).
-
-This is the first part of the second code.
-
+Quando i suoi occhi si illuminano di rosso, mostrerà il seguente messaggio: `IAMLRNED2MCH`. È normale che il gioco vada in crash.
 </details>
 
 ## Indizio 2.2
 
 <details>
 <summary>
-The Clue
+Punto di partenza
 </summary>
-23K2F!00R
+`23K2F!00R`
 </details>
 
 <details>
 <summary>
-Hint 1
+Suggerimento 1
 </summary>
-Read these as two separate parts: 23k2 and F!OOR
+Leggili come due parti separate: `23k2` e `F!OOR`.
 </details>
 
 <details>
 <summary>
-Hint 2
+Suggerimento 2
 </summary>
-Re-watch Luke's videos
+Guarda nuovamente i video di Luke.
 </details>
 
 ### Indizio 2.2.1
 
 <details>
 <summary>
-Hint 3
+Suggerimento 3
 </summary>
-The pig == 2. Read up on the Karnöffel game :-).
+Il Karnöffel è il più antico gioco di carte europeo identificabile nella storia delle carte da gioco, con una tradizione che continua fino ai giorni nostri.
 </details>
 
 <details>
 <summary>
-Hint 4
+Suggerimento 4
 </summary>
-The '3' refers to the triple attack. There is only one card which has this.
+Lista delle carte nell'atto 1:
+- https://cards.vladde.me/downloads/2022-01-07/en.pdf
+- https://cards.vladde.me/downloads/2022-01-07/it.pdf
+ 
+Il "2", che tra l'altro è presente due volte, si riferisce ad un effetto.
+Il "3" si riferisce al triplo attacco.
+La "k" si riferisce a una carta con "king" ("re") nel nome.
 </details>
 
 <details>
 <summary>
-Hint 5
+Suggerimento 5
 </summary>
-The 'k' refers to a card with 'king' in its name.
+
 </details>
 
 <details>
 <summary>
-Answer
+Risposta
 </summary>
 
-You need to play the following cards in the order listed in the hint:
+You need to play the following cards in the order listed in the Suggerimento:
 ![](https://lh3.googleusercontent.com/FmTYN8zXzZLuXRVNE7GEiDiZbF_Wt-bE190W1RNtHNoZi0ByKSECHVD685LeOcrg4MLmmZrN1Te-Gg9puqBKnWMQ6IPd6H5k8F2gekoyvYe9OyEImU4ei1gtr9vlp5CkQg)
 
 This gives us `STOP`, the first part of the code.
@@ -302,35 +309,35 @@ This gives us `STOP`, the first part of the code.
 
 <details>
 <summary>
-Hint 6
+Suggerimento 6
 </summary>
 The same video also has another post-it
 </details>
 
 <details>
 <summary>
-Hint 7
+Suggerimento 7
 </summary>
 F!OOR reads like M!RROR RORR!M which is in the Act 1 rulebook (one of the kraken abilities).
 </details>
 
 <details>
 <summary>
-Hint 8
+Suggerimento 8
 </summary>
 Read something both on a 'floor' and a 'roof'.
 </details>
 
 <details>
 <summary>
-Hint 9
+Suggerimento 9
 </summary>
 Look for it in Act 2
 </details>
 
 <details>
 <summary>
-Answer
+Risposta
 </summary>
 Leshy's cabin in Act 2 contains the safe code. But next to it his cabin has 4 planks missing on the left and 1 on the right.
 
@@ -342,11 +349,11 @@ Making the full second part `STOP27341`.
 
 </details>
 
-## Clue 2.3
+## Indizio 2.3
 
 <details>
 <summary>
-The Clue
+The Indizio
 </summary>
 ARCHIV$NEW#GAME?
 
@@ -354,91 +361,91 @@ This one again is split in two parts separated by the `$`.
 
 </details>
 
-### Clue 2.3.1
+### Indizio 2.3.1
 
 <details>
 <summary>
-Hint 1
+Suggerimento 1
 </summary>
 Remember the Archivist?
 </details>
 
 <details>
 <summary>
-Hint 2
+Suggerimento 2
 </summary>
 Listen carefully to his music
 </details>
 
 <details>
 <summary>
-Hint 3
+Suggerimento 3
 </summary>
 I hope you are able to decode Morse.
 </details>
 
 <details>
 <summary>
-Hint 4
+Suggerimento 4
 </summary>
 The morse you can hear during the Archivist's song spells out `-... .. --. . .- .-.`
 </details>
 
 <details>
 <summary>
-Answer
+Risposta
 </summary>
 
 The morse spells `BIGEAR`.
 This refers to Reginald/Barry. But also on its own it is part of the decoded cypher.
 </details>
 
-### Clue 2.3.2
+### Indizio 2.3.2
 
 <details>
 <summary>
-Hint 5
+Suggerimento 5
 </summary>
 There is another place to use your Morse skills.
 </details>
 
 <details>
 <summary>
-Hint 6
+Suggerimento 6
 </summary>
 This one is related to light flickering.
 </details>
 
 <details>
 <summary>
-Hint 7
+Suggerimento 7
 </summary>
 The 'new game' button in Act 3. (note that in Act 1 it flickers in an irregular pattern).
 </details>
 
 <details>
 <summary>
-Answer
+Risposta
 </summary>
 
 It spells out `NOCHANCE`.
 
-The final clue turned out to be:
+The final Indizio turned out to be:
 
 `BIGEAR$NO#CHANCE`
 
 </details>
 
-### Putting in Clue 2
+### Putting in Indizio 2
 
 <details>
 <summary>
-Answer
+Risposta
 </summary>
 
 Second cypher: `IAMLRNED2MCH|STOP27341|BIGEAR$NO#CHANCE`
 
-Note that to use this clue,
+Note that to use this Indizio,
 
 - go back to the CLI.
 - decode `log.txt` with the first cypher
@@ -460,39 +467,39 @@ Polish Translation
 > [2b] You fucking idiot. the fate of the WORLD, if you take further effects into account ... and throw it into a chest with lots of identical disks? Now we gotta kiss these fucking Russians' shoes or risk a <GNN!NGIMA> worst fucking fate. I certainly have better things to do than read and reread this very secret disc. But <NATEE##|B1> no, you fucking idiots at GameFuna have to finish your game. ITS FUCKING <RCHK1N$> COVER, PEOPLE! [4c] Nobody will play it. Just give me a Super Weasel Kid clone so that I can print it out lest he knock on mine at eleven o'clock in the evening<$56-57M> A Russian with a rise of 8 feet. [5c]
 
 New stuff between `<` and `>` spell: `BCK2B3GNN!NG|MANATEE##|B1RCHK1N$$56-57M`.
-This is the third clue.
+This is the third Indizio.
 
 </details>
 </details>
 
-## Clue 3
+## Indizio 3
 
-### Clue 3.1
+### Indizio 3.1
 
 <details>
 <summary>
-The Clue
+The Indizio
 </summary>
 BCK2B3GNN!NG
 </details>
 
 <details>
 <summary>
-Hint 1
+Suggerimento 1
 </summary>
 You might like to know that Inscryption is based on a Ludum Dare game called 'Sacrifices must be made'.
 </details>
 
 <details>
 <summary>
-Hint 1
+Suggerimento 1
 </summary>
 There is a difference between the original version of SMBM and the post-LD version. Be sure to play the original version (without the bugfixes).
 </details>
 
 <details>
 <summary>
-Hint 3
+Suggerimento 3
 </summary>
 The original version of the LD game checks for a `cipher.cipher` file if you finish it. (The 'bugfix' version does _not_ do this).
 What cipher to enter?
@@ -500,14 +507,14 @@ What cipher to enter?
 
 <details>
 <summary>
-Hint 4
+Suggerimento 4
 </summary>
-Use the cipher obtained from Clue 2: `IAMLRNED2MCH|STOP27341|BIGEAR$NO#CHANCE`.
+Use the cipher obtained from Indizio 2: `IAMLRNED2MCH|STOP27341|BIGEAR$NO#CHANCE`.
 </details>
 
 <details>
 <summary>
-Answer
+Risposta
 </summary>
 
 By doing this and then completing the game, it will print the message 
@@ -519,32 +526,32 @@ By doing this and then completing the game, it will print the message
 
 </details>
 
-### Clue 3.2
+### Indizio 3.2
 
 <details>
 <summary>
-The Clue
+The Indizio
 </summary>
 MANATEE##
 </details>
 
 <details>
 <summary>
-Hint 1
+Suggerimento 1
 </summary>
 A manatee is a water animal.
 </details>
 
 <details>
 <summary>
-Hint 2
+Suggerimento 2
 </summary>
 There is a reference to a card game that has to do with water somewhere.
 </details>
 
 <details>
 <summary>
-Hint 3
+Suggerimento 3
 </summary>
 
 ![](https://lh4.googleusercontent.com/k1mo-ZsrxI0FQwAAtMd4P6jiz9Wa-T4WA_AGyRwa6l4dFPB76FI_d017efvjBMz4_NL9D1tFLW7GmEfQV_8VdeqNmA57GjNQpybeW6WJgzzyeQrDuObnPxsBuGjgydUMNBqAA9Rw=s1600)
@@ -555,7 +562,7 @@ Maybe something about these 'Aqua Romans' can be found elsewhere?
 
 <details>
 <summary>
-Answer
+Risposta
 </summary>
 It turns out that the Aqua Romans are a 'Smashup' card game idea which Daniel Mullins made many years ago.
 
@@ -571,34 +578,34 @@ The solution is `ANTONY###`, referring to the 'Manatee Antony' card.
 
 </details>
 
-### Clue 3.3
+### Indizio 3.3
 
 <details>
 <summary>
-The Clue
+The Indizio
 </summary>
 B1RCHK1N$$56-57M
 </details>
 
 <details>
 <summary>
-Hint 1
+Suggerimento 1
 </summary>
-This is again a clue in two parts, separated by the `$$`
+This is again a Indizio in two parts, separated by the `$$`
 </details>
 
-#### Clue 3.3.1
+#### Indizio 3.3.1
 
 <details>
 <summary>
-Hint 2
+Suggerimento 2
 </summary>
 We have seen the Birchkin elsewhere in the game.
 </details>
 
 <details>
 <summary>
-Hint 3
+Suggerimento 3
 </summary>
 
 The Birchkin is shown in the first of Luke's videos
@@ -611,28 +618,28 @@ Try looking also for the Birchkin in the extended Daniel Mullins universe.
 
 <details>
 <summary>
-Hint 4
+Suggerimento 4
 </summary>
 The Birchkin was featured in an earlier never-released game called 'Catch Monsters'.
 </details>
 
 <details>
 <summary>
-Answer
+Risposta
 </summary>
 The Birchkin is the only monster with the 'Pacifism' ability.
 
 ![](https://lh4.googleusercontent.com/wB6LQUi5MjTJqrdXtV_upEBejUSDYjVMLJUn2e-Zj7SbteAfA8AJGvx1TZkkLracFSQnvFbqeD3hBcinTEVx8ve0fhUIL8KT4FU7qMxEBTQGtw_IYbC4CwGpZX61SzgfJelHTHNn=s1600)
 
-`PACIFISM` is thus the first clue.
+`PACIFISM` is thus the first Indizio.
 
 </details>
 
-#### Clue 3.3.1
+#### Indizio 3.3.1
 
 <details>
 <summary>
-Hint 4
+Suggerimento 4
 </summary>
 
 `56-57M` refers to another game which Daniel Mullins made (free to play).
@@ -640,7 +647,7 @@ Hint 4
 
 <details>
 <summary>
-Hint 5
+Suggerimento 5
 </summary>
 
 The game is `Beneath the Surface`
@@ -648,14 +655,14 @@ The game is `Beneath the Surface`
 
 <details>
 <summary>
-Hint 6
+Suggerimento 6
 </summary>
 Try fishing between 56 and 57 meters deep.
 </details>
 
 <details>
 <summary>
-Hint 7
+Suggerimento 7
 </summary>
 There is a chance of finding an old disk there. It prints as
 
@@ -667,7 +674,7 @@ How to decrypt it?
 
 <details>
 <summary>
-Hint 8
+Suggerimento 8
 </summary>
 
 This game looks for a `cipher.cipher` file to be placed in the same directory as the game itself.
@@ -679,7 +686,7 @@ Which cypher to use?
 
 <details>
 <summary>
-Hint 9
+Suggerimento 9
 </summary>
 
 Using the first cypher, `918234489010|8339344??|8043!$702D!!$666`, the message seen when fishing up the old disk is decrypted.
@@ -695,10 +702,10 @@ How can we put this in the final cipher?
 
 <details>
 <summary>
-Answer
+Risposta
 </summary>
 
-We need the non-letters from the answer to ensure the cipher has the proper length.  
+We need the non-letters from the Risposta to ensure the cipher has the proper length.  
 Thus  
 `Wh0 kn0ws wh4t secrets 4re inscr!b3d upon it?`  
 turns into  
@@ -706,11 +713,11 @@ turns into
 
 </details>
 
-### Putting in Clue 3
+### Putting in Indizio 3
 
 <details>
 <summary>
-Answer
+Risposta
 </summary>
 
 Third cypher: `WHTL!ESAHEAD|ANTONY###|PACIFISM$$0044!3`
@@ -727,22 +734,22 @@ To read everything in chronological order, use the text snippets with the right 
 
 ---
 
-But there is a new clue between the `<` and `>`! It seems to be an URL!
+But there is a new Indizio between the `<` and `>`! It seems to be an URL!
 
 </details>
 
-## Clue 4
+## Indizio 4
 
 <details>
 <summary>
-The Clue
+The Indizio
 </summary>
 `https://www.|kaminskim|fg.com/orderform`
 </details>
 
 <details>
 <summary>
-Hint 1
+Suggerimento 1
 </summary>
 
 You can go to https://www.kaminskimfg.com/orderform
@@ -767,18 +774,18 @@ Current:
 
 <details>
 <summary>
-Answer
+Risposta
 </summary>
 
-Presumably entering your mailing address was the answer to this clue, though I'm not sure if that's confirmed. Either way, multiple people received something in the mail and those items will be discussed below, using [DaBigKahuna's Big Ol' Catch-Me-Up Inscryption Guide(Secret Ending Hunt)](https://docs.google.com/document/u/2/d/e/2PACX-1vTXY6k5k-6p_kjjI_scaBtAjn495e9HqOz8vl95YSBdycjcfU1TUjjT6uWv5b-1R0xvC1SZxGV99Qt7/pub) as reference.
+Presumably entering your mailing address was the Risposta to this Indizio, though I'm not sure if that's confirmed. Either way, multiple people received something in the mail and those items will be discussed below, using [DaBigKahuna's Big Ol' Catch-Me-Up Inscryption Guide(Secret Ending Hunt)](https://docs.google.com/document/u/2/d/e/2PACX-1vTXY6k5k-6p_kjjI_scaBtAjn495e9HqOz8vl95YSBdycjcfU1TUjjT6uWv5b-1R0xvC1SZxGV99Qt7/pub) as reference.
 
 </details>
 
-## Final Clue
+## Final Indizio
 
 <details>
 <summary>
-The Clue
+The Indizio
 </summary>
 
 Kaminski Backup Disks were received by multiple individuals, presumably people that entered their information in the form of the Kaminski site. They are listed below in the order they were received in the mail.
@@ -819,7 +826,7 @@ Due to the filename and contents replaced with `#` signs, it was assumed that th
 
 It was also assumed that the first line might refer to a YouTube video ID, the second line is the middle part of another three part cypher due to the pipes, and the last line stands for `the End
 
-Even though this was only a third of the answer, people were able to put together the fourth and final cypher by coming up with possible solutions that would fit with both `|PLAYING##|` and the assumed `the End`. The answer is shown below.
+Even though this was only a third of the Risposta, people were able to put together the fourth and final cypher by coming up with possible solutions that would fit with both `|PLAYING##|` and the assumed `the End`. The Risposta is shown below.
 
 </details>
 
@@ -881,7 +888,7 @@ Images
 
 <details>
 <summary>
-Answer
+Risposta
 </summary>
 
 The complete contents of all three disks:
