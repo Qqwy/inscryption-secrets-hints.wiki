@@ -171,7 +171,7 @@ Soluzione
 
 Visitarlo nell'Atto 2 ti darà una chiave per l'Atto 3. Quando vai da lui nell'Atto 3, verrà mostrato un messaggio speciale se hai lo schermo in formato letterbox (4:3): `8043!$702D!!$666 `
 
-(oppure: “Bone !$ Lord!!$ 666” in l33t)
+(oppure: `Bone !$ Lord!!$ 666` in l33t)
 </details>
 
 ## Inserire l'Indizio 1
@@ -192,7 +192,7 @@ Mettendo tutto insieme otteniamo: `SE:167BP:TRU|23K2F!00R|ARCHIV$NEW#GAME?`
 
 ## Indizio 2.1
 
-`SE:167BP:TRU`
+`SE:167BP:TRU`.
 
 <details>
 <summary>
@@ -240,7 +240,7 @@ Quando i suoi occhi si illuminano di rosso, mostrerà il seguente messaggio: `IA
 
 ## Indizio 2.2
 
-`23K2F!00R`
+`23K2F!00R`.
 
 <details>
 <summary>
@@ -266,9 +266,10 @@ Lista delle carte nell'atto 1:
 - https://cards.vladde.me/downloads/2022-01-07/en.pdf
 - https://cards.vladde.me/downloads/2022-01-07/it.pdf
  
-Il "2", che tra l'altro è presente due volte, nel Karnöffel si riferisce alla carta Deuce.
-Il "3" si riferisce al triplo attacco.
-La "k" si riferisce a una carta con "king" ("re") nel nome.
+Ogni lettera si riferisce a qualcosa di preciso:
+- Il "2", che tra l'altro è presente due volte, nel Karnöffel si riferisce alla carta Deuce.
+- Il "3" si riferisce al triplo attacco.
+- La "k" si riferisce a una carta con "king" ("re") nel nome.
 </details>
 
 <details>
@@ -276,7 +277,8 @@ La "k" si riferisce a una carta con "king" ("re") nel nome.
 Risposta 1
 </summary>
 
-Devi giocare le seguenti carte nell'ordine indicato dall'indizio:
+Devi giocare le seguenti carte nell'ordine indicato:
+
 ![](https://lh3.googleusercontent.com/FmTYN8zXzZLuXRVNE7GEiDiZbF_Wt-bE190W1RNtHNoZi0ByKSECHVD685LeOcrg4MLmmZrN1Te-Gg9puqBKnWMQ6IPd6H5k8F2gekoyvYe9OyEImU4ei1gtr9vlp5CkQg)
 
 Questo ci dà `STOP`, la prima parte del codice.
@@ -286,6 +288,7 @@ Questo ci dà `STOP`, la prima parte del codice.
 <summary>
 Suggerimento 4
 </summary>
+
 Nello stesso video, si vede anche un altro post-it
 </details>
 
@@ -293,100 +296,87 @@ Nello stesso video, si vede anche un altro post-it
 <summary>
 Suggerimento 5
 </summary>
-`F!OOR` si legge come `M!RROR RORR!M` che è nel regolamento dell'atto 1 (una delle abilità del kraken).
+`F!00R` può essere invertito. Nel video di cui sopra, c'era una nota adesiva con `M!RROR RORR!M`.
 </details>
 
 <details>
 <summary>
 Suggerimento 6
 </summary>
+
 Leggi qualcosa sia su un "pavimento" (floor) che su un "tetto" (roof). Guarda nell'atto 2.
-</details>.
+</details>
 
 <details>
 <summary>
 Risposta 2
 </summary>
-La cabina di Leshy nell'Atto 2 contiene il codice della cassaforte. Ma accanto ad essa, ha 4 assi mancanti a sinistra e 1 a destra.
+
+Guardando la casa del Leshy nell'Atto 2, puoi vedere il codice di sicurezza e i buchi sul tetto della baracca. Utilizzando il numero di fori come numeri, si può creare il codice '27341'.
 
 ![](https://lh4.googleusercontent.com/r6qu0kbd0Mwqz_BEyz_S4efsUZVKKcF8WXPuazwH6zofSl_cb7Fq1gn0RRdBnU1WeF0MiiOY-bv3Su4sgL8Owbt3v3Z48UJSNFPcIGFlLHvVRDWJUhk9G0pDDbv7T-JCZukC-32b=s1600)
 
-Questo significa che questa parte del codice è `27341`, la  seconda parte completa è invece `STOP27341`.
+La  seconda parte completa è invece `STOP27341`.
+
+In realtà, la vera soluzione all'enigma non è quella che ho riportato. Infatti, è stato scoperto che la vera risposta era nascosta negli asset dei file di gioco per le trame del pavimento e che i buchi nel tetto di Leshy erano solo una coincidenza.
 
 </details>
 
 ## Indizio 2.3
 
-<details>
-<summary>
-The Indizio
-</summary>
-ARCHIV$NEW#GAME?
-
-This one again is split in two parts separated by the `$`.
-
-</details>
-
-### Indizio 2.3.1
+`ARCHIV$NEW#GAME?`.
 
 <details>
 <summary>
 Suggerimento 1
 </summary>
-Remember the Archivist?
+
+Anche questo è diviso in due parti separate da `$`.
 </details>
 
 <details>
 <summary>
 Suggerimento 2
 </summary>
-Listen carefully to his music
+
+Ti ricordi l'Archivista? Ascolta attentamente la sua musica.
 </details>
 
 <details>
 <summary>
 Suggerimento 3
 </summary>
-I hope you are able to decode Morse.
+Spero che tu sia in grado di decodificare il codice morse: `-... .. --. . .- .-.`
+</details>
+
+<details>
+<summary>
+Risposta
+</summary>
+
+Il codice Morse si traduce in 'BIGEAR'. Si riferisce a Reginald/Barry, ma è anche la prima parte della soluzione.
 </details>
 
 <details>
 <summary>
 Suggerimento 4
 </summary>
-The morse you can hear during the Archivist's song spells out `-... .. --. . .- .-.`
+C'è un altro posto dove usare le tue abilità di traduzione del codice Morse. 
 </details>
 
-<details>
-<summary>
-Risposta
-</summary>
-
-The morse spells `BIGEAR`.
-This refers to Reginald/Barry. But also on its own it is part of the decoded cypher.
-</details>
-
-### Indizio 2.3.2
 
 <details>
 <summary>
 Suggerimento 5
 </summary>
-There is another place to use your Morse skills.
+Stavolta il codice Morse è correlato allo sfarfallio della luce.
 </details>
 
 <details>
 <summary>
 Suggerimento 6
 </summary>
-This one is related to light flickering.
-</details>
-
-<details>
-<summary>
-Suggerimento 7
-</summary>
-The 'new game' button in Act 3. (note that in Act 1 it flickers in an irregular pattern).
+Il pulsante "Nuova Partita" nell'Atto 3. Notare che nell'Atto 1 lampeggia in modo irregolare.
 </details>
 
 <details>
@@ -394,12 +384,7 @@ The 'new game' button in Act 3. (note that in Act 1 it flickers in an irregular 
 Risposta
 </summary>
 
-It spells out `NOCHANCE`.
-
-The final Indizio turned out to be:
-
-`BIGEAR$NO#CHANCE`
-
+Il codice Morse si traduce in "NOCHANCE". Riutilizziamo '#' per gli spazi, quindi il codice finale è 'BIGEAR$NO#CHANCE'
 </details>
 
 ### Putting in Indizio 2
