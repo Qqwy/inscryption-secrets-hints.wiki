@@ -387,40 +387,33 @@ Risposta
 Il codice Morse si traduce in "NOCHANCE". Riutilizziamo '#' per gli spazi, quindi il codice finale è 'BIGEAR$NO#CHANCE'
 </details>
 
-### Putting in Indizio 2
+## Inserire l'Indizio 2
 
 <details>
 <summary>
 Risposta
 </summary>
 
-Second cypher: `IAMLRNED2MCH|STOP27341|BIGEAR$NO#CHANCE`
+Seconda cifra: `IAMLRNED2MCH|STOP27341|BIGEAR$NO#CHANCE`
 
-Note that to use this Indizio,
+Per usarla, devi:
 
-- go back to the CLI.
-- decode `log.txt` with the first cypher
-- `save log.txt`
-- decode `log.txt` with the second cypher.
+- entrare nuovamente nella CLI;
+- `decode log.txt` con la prima cifra;
+- `save log.txt`;
+- `decode log.txt` con la seconda cifra.
 
-Resulting text:
-[](https://lh4.googleusercontent.com/nj16Uj11iipUXVliB7JngdkP457uFu_jUOl9hJZMPcF5YlhCYbYig1GffAlX-84Bz4PJiqkEVKmWPR4aHTGHZIUHbHROUpn4xtALkIM5wO3FkLA4_MPZXg0ck9XPzgiDBjWKTifq=s1600)
+Testo risultante:
 
-This is Polish.
+![](https://lh4.googleusercontent.com/nj16Uj11iipUXVliB7JngdkP457uFu_jUOl9hJZMPcF5YlhCYbYig1GffAlX-84Bz4PJiqkEVKmWPR4aHTGHZIUHbHROUpn4xtALkIM5wO3FkLA4_MPZXg0ck9XPzgiDBjWKTifq=s1600)
 
-<details>
-<summary>
-Polish Translation
-</summary>
+È scritto in polacco, ma ecco la traduzione in inglese: 
 
 > [1b] I have failed to break that encryption.<BCK2B3> I shouldn't even be, but what can I do to kill the fucking time?
 >
 > [2b] You fucking idiot. the fate of the WORLD, if you take further effects into account ... and throw it into a chest with lots of identical disks? Now we gotta kiss these fucking Russians' shoes or risk a <GNN!NGIMA> worst fucking fate. I certainly have better things to do than read and reread this very secret disc. But <NATEE##|B1> no, you fucking idiots at GameFuna have to finish your game. ITS FUCKING <RCHK1N$> COVER, PEOPLE! [4c] Nobody will play it. Just give me a Super Weasel Kid clone so that I can print it out lest he knock on mine at eleven o'clock in the evening<$56-57M> A Russian with a rise of 8 feet. [5c]
 
-New stuff between `<` and `>` spell: `BCK2B3GNN!NG|MANATEE##|B1RCHK1N$$56-57M`.
-This is the third Indizio.
-
-</details>
+Nuovo testo tra `<` e `>`: `BCK2B3GNN!NG|MANATEE##|B1RCHK1N$$56-57M`. Ecco il terzo indizio.
 </details>
 
 ## Indizio 3
