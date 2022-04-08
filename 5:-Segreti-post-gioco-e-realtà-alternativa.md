@@ -192,13 +192,7 @@ Mettendo tutto insieme otteniamo: `SE:167BP:TRU|23K2F!00R|ARCHIV$NEW#GAME?`
 
 ## Indizio 2.1
 
-<details>
-<summary>
-Punto di partenza
-</summary>
-
 `SE:167BP:TRU`
-</details>
 
 <details>
 <summary>
@@ -221,7 +215,7 @@ Suggerimento 2
 Suggerimento 3
 </summary>
 
-Qualcosa cambia nel gioco se modifichi il tuo file `SaveFile.gwsave` (nella cartella di installazione).
+Cambia qualcosa nel gioco se modifichi il tuo file `SaveFile.gwsave` (nella cartella di installazione).
 </details>
 
 <details>
@@ -232,9 +226,11 @@ Risposta
 Apri il tuo `SaveFile.gwsave` e apporta le seguenti modifiche:
 
 Scrivi "167" nell'oggetto degli eventi completati:
+
 ![](https://lh3.googleusercontent.com/g_lEu5w6Ylhx-n6ncFjgjVYm9gpEfosetgkIqXVLh3mIafjVswsYAeSVNNZBZZMp8f9tTO-2Sqnd0HQppZa-2lv1gjv4PrInW7G7BdWwGN5uS-5cxtR94rP2xi91aOWtYzJBQDlK=s1600)
 
 Setta "bonelordPuzzleActive" a "true":
+
 ![](https://lh6.googleusercontent.com/hmwkWUk27Rcj1-r-fGTXcEoH43uvBTa2KTi9QSK16Ah0bTnyVQODqP6PrXnTMKtgr46VLscT9a7M_HAuuwIyssc9iToneq6yH11-1Y80f9UBSL76KYFueYXLQ4Uu9oHmVZJuEsVR=s1600)
 
 e poi vai (attraverso, ad esempio, la selezione del capitolo) al capitolo 2 (la cabina di Leshy dopo il tutorial), puoi fare clic sul teschio del Signore delle Ossa molte volte.
@@ -244,108 +240,78 @@ Quando i suoi occhi si illuminano di rosso, mostrerà il seguente messaggio: `IA
 
 ## Indizio 2.2
 
-<details>
-<summary>
-Punto di partenza
-</summary>
 `23K2F!00R`
-</details>
 
 <details>
 <summary>
 Suggerimento 1
 </summary>
-Leggili come due parti separate: `23k2` e `F!OOR`.
+
+Leggi l'indizio come due parti separate: `23K2` e `F!OOR`, e guarda nuovamente i video di Luke.
 </details>
 
 <details>
 <summary>
 Suggerimento 2
 </summary>
-Guarda nuovamente i video di Luke.
-</details>
-
-### Indizio 2.2.1
-
-<details>
-<summary>
-Suggerimento 3
-</summary>
 Il Karnöffel è il più antico gioco di carte europeo identificabile nella storia delle carte da gioco, con una tradizione che continua fino ai giorni nostri.
 </details>
 
 <details>
 <summary>
-Suggerimento 4
+Suggerimento 3
 </summary>
 Lista delle carte nell'atto 1:
+
 - https://cards.vladde.me/downloads/2022-01-07/en.pdf
 - https://cards.vladde.me/downloads/2022-01-07/it.pdf
  
-Il "2", che tra l'altro è presente due volte, si riferisce ad un effetto.
+Il "2", che tra l'altro è presente due volte, nel Karnöffel si riferisce alla carta Deuce.
 Il "3" si riferisce al triplo attacco.
 La "k" si riferisce a una carta con "king" ("re") nel nome.
 </details>
 
 <details>
 <summary>
-Suggerimento 5
+Risposta 1
 </summary>
 
+Devi giocare le seguenti carte nell'ordine indicato dall'indizio:
+![](https://lh3.googleusercontent.com/FmTYN8zXzZLuXRVNE7GEiDiZbF_Wt-bE190W1RNtHNoZi0ByKSECHVD685LeOcrg4MLmmZrN1Te-Gg9puqBKnWMQ6IPd6H5k8F2gekoyvYe9OyEImU4ei1gtr9vlp5CkQg)
+
+Questo ci dà `STOP`, la prima parte del codice.
 </details>
 
 <details>
 <summary>
-Risposta
+Suggerimento 4
 </summary>
-
-You need to play the following cards in the order listed in the Suggerimento:
-![](https://lh3.googleusercontent.com/FmTYN8zXzZLuXRVNE7GEiDiZbF_Wt-bE190W1RNtHNoZi0ByKSECHVD685LeOcrg4MLmmZrN1Te-Gg9puqBKnWMQ6IPd6H5k8F2gekoyvYe9OyEImU4ei1gtr9vlp5CkQg)
-
-This gives us `STOP`, the first part of the code.
+Nello stesso video, si vede anche un altro post-it
 </details>
 
-### Indizio 2.2.2
+<details>
+<summary>
+Suggerimento 5
+</summary>
+`F!OOR` si legge come `M!RROR RORR!M` che è nel regolamento dell'atto 1 (una delle abilità del kraken).
+</details>
 
 <details>
 <summary>
 Suggerimento 6
 </summary>
-The same video also has another post-it
-</details>
+Leggi qualcosa sia su un "pavimento" (floor) che su un "tetto" (roof). Guarda nell'atto 2.
+</details>.
 
 <details>
 <summary>
-Suggerimento 7
+Risposta 2
 </summary>
-F!OOR reads like M!RROR RORR!M which is in the Act 1 rulebook (one of the kraken abilities).
-</details>
-
-<details>
-<summary>
-Suggerimento 8
-</summary>
-Read something both on a 'floor' and a 'roof'.
-</details>
-
-<details>
-<summary>
-Suggerimento 9
-</summary>
-Look for it in Act 2
-</details>
-
-<details>
-<summary>
-Risposta
-</summary>
-Leshy's cabin in Act 2 contains the safe code. But next to it his cabin has 4 planks missing on the left and 1 on the right.
+La cabina di Leshy nell'Atto 2 contiene il codice della cassaforte. Ma accanto ad essa, ha 4 assi mancanti a sinistra e 1 a destra.
 
 ![](https://lh4.googleusercontent.com/r6qu0kbd0Mwqz_BEyz_S4efsUZVKKcF8WXPuazwH6zofSl_cb7Fq1gn0RRdBnU1WeF0MiiOY-bv3Su4sgL8Owbt3v3Z48UJSNFPcIGFlLHvVRDWJUhk9G0pDDbv7T-JCZukC-32b=s1600)
 
-This makes the second part of the code part of the code `27341`.
-
-Making the full second part `STOP27341`.
+Questo significa che questa parte del codice è `27341`, la  seconda parte completa è invece `STOP27341`.
 
 </details>
 
