@@ -71,21 +71,21 @@ Hint 1
 </details>
 
 <details>
-Those two (forgot name) halves seem unique
+Those two broken obolus halves seem unique
 <summary>
 Hint 2
 </summary>
 </details>
 
 <details>
-Maybe try combining the (forgot names)
+Maybe try combining the broken obolus
 <summary>
 Hint 3
 </summary>
 </details>
 
 <details>
-If you don't have the two (forgot name) halves, buy them from the shop in grimora's crypt then put them side by side in a battle. Then talk to the bonelord and go down the staircase
+If you don't have the two broken obolus halves, buy them from the shop in grimora's crypt then put them side by side in a battle. Then talk to the bonelord and go down the staircase
 <summary>
 Answer
 </summary>
